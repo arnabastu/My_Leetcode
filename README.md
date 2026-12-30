@@ -13,6 +13,7 @@ A collection of my LeetCode questions that I have solved till now!
 | [0048-rotate-image](https://github.com/arnabastu/My_Leetcode/tree/master/0048-rotate-image) |
 | [0069-sqrtx](https://github.com/arnabastu/My_Leetcode/tree/master/0069-sqrtx) |
 | [0189-rotate-array](https://github.com/arnabastu/My_Leetcode/tree/master/0189-rotate-array) |
+| [0204-count-primes](https://github.com/arnabastu/My_Leetcode/tree/master/0204-count-primes) |
 | [0268-missing-number](https://github.com/arnabastu/My_Leetcode/tree/master/0268-missing-number) |
 | [0507-perfect-number](https://github.com/arnabastu/My_Leetcode/tree/master/0507-perfect-number) |
 | [3658-gcd-of-odd-and-even-sums](https://github.com/arnabastu/My_Leetcode/tree/master/3658-gcd-of-odd-and-even-sums) |
@@ -42,6 +43,7 @@ A collection of my LeetCode questions that I have solved till now!
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/arnabastu/My_Leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0128-longest-consecutive-sequence](https://github.com/arnabastu/My_Leetcode/tree/master/0128-longest-consecutive-sequence) |
 | [0189-rotate-array](https://github.com/arnabastu/My_Leetcode/tree/master/0189-rotate-array) |
+| [0204-count-primes](https://github.com/arnabastu/My_Leetcode/tree/master/0204-count-primes) |
 | [0268-missing-number](https://github.com/arnabastu/My_Leetcode/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/arnabastu/My_Leetcode/tree/master/0283-move-zeroes) |
 | [0496-next-greater-element-i](https://github.com/arnabastu/My_Leetcode/tree/master/0496-next-greater-element-i) |
@@ -164,6 +166,7 @@ A collection of my LeetCode questions that I have solved till now!
 ## Number Theory
 |  |
 | ------- |
+| [0204-count-primes](https://github.com/arnabastu/My_Leetcode/tree/master/0204-count-primes) |
 | [3658-gcd-of-odd-and-even-sums](https://github.com/arnabastu/My_Leetcode/tree/master/3658-gcd-of-odd-and-even-sums) |
 ## Stack
 |  |
@@ -180,4 +183,20 @@ A collection of my LeetCode questions that I have solved till now!
 | ------- |
 | [0496-next-greater-element-i](https://github.com/arnabastu/My_Leetcode/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/arnabastu/My_Leetcode/tree/master/0503-next-greater-element-ii) |
+## Enumeration
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/arnabastu/My_Leetcode/tree/master/0204-count-primes) |
+## Primality Test
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/arnabastu/My_Leetcode/tree/master/0204-count-primes) |
+## Sieve Theory
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/arnabastu/My_Leetcode/tree/master/0204-count-primes) |
+## Prime Number Sieve
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/arnabastu/My_Leetcode/tree/master/0204-count-primes) |
 <!---LeetCode Topics End-->
